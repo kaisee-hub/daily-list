@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Daily List</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Daily List</h1>
+      <p class="intro">A small to-do list that stays in your browser.</p>
+      <form id="form">
+        <label for="task">New task</label>
+        <div class="row">
+          <input id="task" required maxlength="160" /><button>Add task</button>
+        </div>
+      </form>
+      <div class="actions">
+        <button id="clear" class="secondary">Clear completed</button>
+      </div>
+      <ul id="list"></ul>
+      <p id="status" role="status"></p>
+    </main>
+  </body>
+</html>
